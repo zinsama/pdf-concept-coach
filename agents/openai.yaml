@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Concept Coach"
+  short_description: "Explain selected PDF pages through core concepts."
+  default_prompt: "Use $pdf-concept-coach to analyze pages 42-44 of this professional PDF and explain the three most important concepts."
